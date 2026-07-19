@@ -1,0 +1,159 @@
+{
+  "generated_at": "2026-07-19T16:55:35.621Z",
+  "termination_method": "Child process is forcibly terminated at a deterministic stdout fault hook.",
+  "scenarios": [
+    {
+      "scenario": "before_save",
+      "fault_hook": true,
+      "process_exit": {
+        "code": null,
+        "signal": "SIGKILL"
+      },
+      "active_integrity": "ok",
+      "active_marker": {
+        "marker": "baseline",
+        "app_version": "0.1.0",
+        "revision": 1,
+        "updated_at": "2026-07-19T16:55:33.247Z"
+      },
+      "observed": "No transaction started; last committed marker remained readable.",
+      "passed": true
+    },
+    {
+      "scenario": "during_transaction",
+      "fault_hook": true,
+      "process_exit": {
+        "code": null,
+        "signal": "SIGKILL"
+      },
+      "active_integrity": "ok",
+      "active_marker": {
+        "marker": "baseline",
+        "app_version": "0.1.0",
+        "revision": 1,
+        "updated_at": "2026-07-19T16:55:33.427Z"
+      },
+      "observed": "Uncommitted marker was rolled back; baseline remained readable.",
+      "passed": true
+    },
+    {
+      "scenario": "after_commit",
+      "fault_hook": true,
+      "process_exit": {
+        "code": null,
+        "signal": "SIGKILL"
+      },
+      "active_integrity": "ok",
+      "active_marker": {
+        "marker": "after-commit",
+        "app_version": "0.1.0",
+        "revision": 2,
+        "updated_at": "2026-07-19T16:55:33.754Z"
+      },
+      "observed": "Committed marker survived immediate process termination.",
+      "passed": true
+    },
+    {
+      "scenario": "during_backup",
+      "fault_hook": true,
+      "process_exit": {
+        "code": null,
+        "signal": "SIGKILL"
+      },
+      "active_integrity": "ok",
+      "active_marker": {
+        "marker": "baseline",
+        "app_version": "0.1.0",
+        "revision": 1,
+        "updated_at": "2026-07-19T16:55:33.931Z"
+      },
+      "observed": "Active DB and last stable backup remained valid; partial backup was not published.",
+      "passed": true
+    },
+    {
+      "scenario": "during_restore",
+      "fault_hook": true,
+      "process_exit": {
+        "code": null,
+        "signal": "SIGKILL"
+      },
+      "active_integrity": "ok",
+      "active_marker": {
+        "marker": "baseline",
+        "app_version": "0.1.0",
+        "revision": 1,
+        "updated_at": "2026-07-19T16:55:34.947Z"
+      },
+      "observed": "Active workspace remained valid; incomplete staging directory was not promoted.",
+      "passed": true
+    },
+    {
+      "scenario": "during_migration",
+      "fault_hook": true,
+      "process_exit": {
+        "code": null,
+        "signal": "SIGKILL"
+      },
+      "active_integrity": "ok",
+      "active_marker": {
+        "marker": "baseline",
+        "app_version": "0.1.0",
+        "revision": 1,
+        "updated_at": "2026-07-19T16:55:35.486Z"
+      },
+      "observed": "Schema transaction rolled back to version 1; migration table was absent.",
+      "passed": true
+    }
+  ],
+  "expected_failure_samples": [
+    {
+      "scenario": "before_save",
+      "injected_process_exit": {
+        "code": null,
+        "signal": "SIGKILL"
+      },
+      "rejected_or_recovered_artifact": "No transaction started; last committed marker remained readable."
+    },
+    {
+      "scenario": "during_transaction",
+      "injected_process_exit": {
+        "code": null,
+        "signal": "SIGKILL"
+      },
+      "rejected_or_recovered_artifact": "Uncommitted marker was rolled back; baseline remained readable."
+    },
+    {
+      "scenario": "after_commit",
+      "injected_process_exit": {
+        "code": null,
+        "signal": "SIGKILL"
+      },
+      "rejected_or_recovered_artifact": "Committed marker survived immediate process termination."
+    },
+    {
+      "scenario": "during_backup",
+      "injected_process_exit": {
+        "code": null,
+        "signal": "SIGKILL"
+      },
+      "rejected_or_recovered_artifact": "Active DB and last stable backup remained valid; partial backup was not published."
+    },
+    {
+      "scenario": "during_restore",
+      "injected_process_exit": {
+        "code": null,
+        "signal": "SIGKILL"
+      },
+      "rejected_or_recovered_artifact": "Active workspace remained valid; incomplete staging directory was not promoted."
+    },
+    {
+      "scenario": "during_migration",
+      "injected_process_exit": {
+        "code": null,
+        "signal": "SIGKILL"
+      },
+      "rejected_or_recovered_artifact": "Schema transaction rolled back to version 1; migration table was absent."
+    }
+  ],
+  "status": "PASS"
+}

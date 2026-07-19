@@ -1,0 +1,181 @@
+{
+  "generated_at": "2026-07-19T17:03:45.494Z",
+  "status": "PASS",
+  "runtime": {
+    "runtime": "ollama",
+    "version": "0.31.2",
+    "model": "llama3:latest"
+  },
+  "probe_attempts": [
+    {
+      "attempt": 1,
+      "status": "PASS"
+    }
+  ],
+  "gate": "20-fixture live local-AI fact preservation",
+  "samples_executed": 20,
+  "samples_passed": 20,
+  "results": [
+    {
+      "sample_id": "F01",
+      "passed": true,
+      "missing_tokens": [],
+      "unexpected_numbers": [],
+      "output_sha256": "55586efa66e8b5f4adb69be7d19cc38d2767cba7970d1a2805761199b635b45a",
+      "output_bytes": 345
+    },
+    {
+      "sample_id": "F02",
+      "passed": true,
+      "missing_tokens": [],
+      "unexpected_numbers": [],
+      "output_sha256": "a1e8eccc0c957002407e397bc0d80d1bbbf0e89c435c4dad2bf61b2792b1469e",
+      "output_bytes": 329
+    },
+    {
+      "sample_id": "F03",
+      "passed": true,
+      "missing_tokens": [],
+      "unexpected_numbers": [],
+      "output_sha256": "72e6406ff487fde11b50453d9013922cec5047cc780870cf014bca2ee3716edd",
+      "output_bytes": 337
+    },
+    {
+      "sample_id": "F04",
+      "passed": true,
+      "missing_tokens": [],
+      "unexpected_numbers": [],
+      "output_sha256": "61328ca3ab70662f53ad0081dbde02ea2f0da58282bce4631ee7231550e78407",
+      "output_bytes": 333
+    },
+    {
+      "sample_id": "F05",
+      "passed": true,
+      "missing_tokens": [],
+      "unexpected_numbers": [],
+      "output_sha256": "892650f83529187daccbd716717abd707c2dfe07499a517867b686f91515d04d",
+      "output_bytes": 333
+    },
+    {
+      "sample_id": "F06",
+      "passed": true,
+      "missing_tokens": [],
+      "unexpected_numbers": [],
+      "output_sha256": "1a9dcb6fa09818ddac8e70577bcdcdee5159b121a6b1f615a95c7b3ec1c41593",
+      "output_bytes": 332
+    },
+    {
+      "sample_id": "F07",
+      "passed": true,
+      "missing_tokens": [],
+      "unexpected_numbers": [],
+      "output_sha256": "a12bff9ea5f4f26987595747f6e922af1bd50693ae571dba3bffb5f4e9267fe8",
+      "output_bytes": 332
+    },
+    {
+      "sample_id": "F08",
+      "passed": true,
+      "missing_tokens": [],
+      "unexpected_numbers": [],
+      "output_sha256": "1aa97fab9e9611dcf20f20f898b4165c885d0ec803d1f6bb47ca81133498ef81",
+      "output_bytes": 332
+    },
+    {
+      "sample_id": "F09",
+      "passed": true,
+      "missing_tokens": [],
+      "unexpected_numbers": [],
+      "output_sha256": "318e687bbd2a3f1e86268ae79fef63bb0cb86c5ec5a9d6824f55351622d7ac52",
+      "output_bytes": 289
+    },
+    {
+      "sample_id": "F10",
+      "passed": true,
+      "missing_tokens": [],
+      "unexpected_numbers": [],
+      "output_sha256": "53b757998722f45a03b9daf217c720bfe9caaf67870830b2289452d147837de1",
+      "output_bytes": 333
+    },
+    {
+      "sample_id": "F11",
+      "passed": true,
+      "missing_tokens": [],
+      "unexpected_numbers": [],
+      "output_sha256": "c60c127cba29ff5e4416dd77a86d26a6eccac5b8245841b8825974d034986f1d",
+      "output_bytes": 340
+    },
+    {
+      "sample_id": "F12",
+      "passed": true,
+      "missing_tokens": [],
+      "unexpected_numbers": [],
+      "output_sha256": "685423c3df37570d689d4b70bf4392d44acba0ebf5f7f9893dae6447172360c2",
+      "output_bytes": 385
+    },
+    {
+      "sample_id": "F13",
+      "passed": true,
+      "missing_tokens": [],
+      "unexpected_numbers": [],
+      "output_sha256": "a8f225e3196eb0c240d1b749f3fb10b3dd0400875cd0bbb28429f4d7c12cd3ce",
+      "output_bytes": 333
+    },
+    {
+      "sample_id": "F14",
+      "passed": true,
+      "missing_tokens": [],
+      "unexpected_numbers": [],
+      "output_sha256": "97247c9000c918e61d2de17adc3887d9d4064c519c3322ff3b08257409dd9aec",
+      "output_bytes": 335
+    },
+    {
+      "sample_id": "F15",
+      "passed": true,
+      "missing_tokens": [],
+      "unexpected_numbers": [],
+      "output_sha256": "9481c228860bce92e6dd3350d27e91c3af51403dd0634b09b6d26708e68ce41d",
+      "output_bytes": 335
+    },
+    {
+      "sample_id": "F16",
+      "passed": true,
+      "missing_tokens": [],
+      "unexpected_numbers": [],
+      "output_sha256": "c9c416d6159cfb2105c3d1e650f87e3439ee767eec1875d310ba3c13e95856b2",
+      "output_bytes": 337
+    },
+    {
+      "sample_id": "F17",
+      "passed": true,
+      "missing_tokens": [],
+      "unexpected_numbers": [],
+      "output_sha256": "e564da5bf70b03a52fae003de9bcd7cedfafcba05802011a2805dffc829ed736",
+      "output_bytes": 331
+    },
+    {
+      "sample_id": "F18",
+      "passed": true,
+      "missing_tokens": [],
+      "unexpected_numbers": [],
+      "output_sha256": "3267056693c3d1117ee0a103707d030898c1ed40a07845f1283a4883ba199587",
+      "output_bytes": 336
+    },
+    {
+      "sample_id": "F19",
+      "passed": true,
+      "missing_tokens": [],
+      "unexpected_numbers": [],
+      "output_sha256": "6bdeaa6b4f98a5c85b4bc448078772309a5d78198dea04736d552ac248911d9a",
+      "output_bytes": 331
+    },
+    {
+      "sample_id": "F20",
+      "passed": true,
+      "missing_tokens": [],
+      "unexpected_numbers": [],
+      "output_sha256": "01cc36a74150e48932243eaba9ee61096054b337ac6717a6d640c401efb409aa",
+      "output_bytes": 334
+    }
+  ],
+  "privacy": "Evidence stores hashes, byte counts, and synthetic failure tokens; prompts and model output are not persisted."
+}

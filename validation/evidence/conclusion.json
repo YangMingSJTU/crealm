@@ -1,0 +1,53 @@
+{
+  "generated_at": "2026-07-19T17:04:54.478Z",
+  "conclusion": "Needs Revision",
+  "has_failure": false,
+  "gates": [
+    {
+      "name": "Automated unit and contract suite",
+      "status": "PASS",
+      "evidence": "AI mock contracts, security boundaries, SQLite persistence/backup"
+    },
+    {
+      "name": "Full reference-host capacity profile",
+      "status": "PASS",
+      "evidence": "cold=153.1ms, search p95=0.00ms, autosave p95=2.67ms"
+    },
+    {
+      "name": "Six deterministic process-termination faults",
+      "status": "PASS",
+      "evidence": "6/6 passed"
+    },
+    {
+      "name": "Unsigned install/upgrade/uninstall retention",
+      "status": "PASS",
+      "evidence": "3/3 steps passed; workspace retained=true"
+    },
+    {
+      "name": "Signed Windows installer lifecycle",
+      "status": "BLOCKED",
+      "evidence": "No valid Authenticode signature on both installers."
+    },
+    {
+      "name": "8 GB host without a discrete GPU",
+      "status": "BLOCKED",
+      "evidence": "Captured host=15.7 GiB; minimum-host match=false"
+    },
+    {
+      "name": "Live Ollama 20-fixture AI regression",
+      "status": "PASS",
+      "evidence": "20/20 passed; blocker=none"
+    }
+  ],
+  "evidence_files": [
+    "REPORT.md",
+    "ai-live.json",
+    "automation-summary.json",
+    "capacity-full.json",
+    "capacity-quick.json",
+    "conclusion.json",
+    "environment.json",
+    "fault-injection.json",
+    "installer-lifecycle.json"
+  ]
+}

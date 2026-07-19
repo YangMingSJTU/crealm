@@ -1,0 +1,6 @@
+node_modules/
+.npm-cache/
+dist/
+.tmp/
+evidence/*.sqlite3*
+evidence/*.crealm-backup*

@@ -1,0 +1,98 @@
+{
+  "generated_at": "2026-07-19T16:55:15.033Z",
+  "host": {
+    "platform": "win32",
+    "release": "10.0.26200",
+    "architecture": "x64",
+    "cpu": "12th Gen Intel(R) Core(TM) i5-12600KF",
+    "logical_processors": 16,
+    "total_memory_bytes": 16885964800,
+    "free_memory_bytes_at_capture": 2072064000,
+    "gpu": [
+      {
+        "name": "NVIDIA GeForce RTX 3060 Ti",
+        "driver_version": "32.0.15.9595"
+      },
+      {
+        "name": "OrayIddDriver Device",
+        "driver_version": "17.50.19.949"
+      }
+    ],
+    "is_target_minimum_8gb_no_discrete_gpu": false
+  },
+  "runtimes": {
+    "node": "v24.14.0",
+    "electron_node": "v24.18.0",
+    "npm": "11.9.0",
+    "electron_package": "43.1.0",
+    "electron_runtime": {
+      "status": "available",
+      "versions": {
+        "node": "24.18.0",
+        "acorn": "8.16.0",
+        "ada": "3.4.4",
+        "amaro": "1.1.9",
+        "ares": "1.34.6",
+        "brotli": "1.2.0",
+        "cldr": "48.0",
+        "icu": "78.2",
+        "llhttp": "9.4.2",
+        "merve": "1.2.2",
+        "modules": "148",
+        "napi": "10",
+        "nbytes": "0.1.4",
+        "ncrypto": "0.0.1",
+        "nghttp2": "1.69.0",
+        "nghttp3": "",
+        "ngtcp2": "",
+        "openssl": "0.0.0",
+        "simdjson": "4.6.4",
+        "simdutf": "7.7.0",
+        "sqlite": "3.53.1",
+        "tz": "2025c",
+        "undici": "7.28.0",
+        "unicode": "17.0",
+        "uv": "1.52.1",
+        "uvwasi": "0.0.23",
+        "v8": "15.0.245.13-electron.0",
+        "zlib": "1.3.2.1-motley",
+        "zstd": "1.6.0",
+        "electron": "43.1.0",
+        "chrome": "150.0.7871.47"
+      }
+    },
+    "better_sqlite3": "12.11.1",
+    "sqlite": "3.53.2",
+    "sqlite_has_fts5": true,
+    "electron_builder": "26.15.3",
+    "yauzl": "3.4.0",
+    "yazl": "3.3.1",
+    "ollama_cli": {
+      "status": 0,
+      "stdout": "Warning: could not connect to a running Ollama instance\nWarning: client version is 0.31.2",
+      "stderr": ""
+    },
+    "ollama_service": {
+      "available": false,
+      "error_code": "unavailable"
+    }
+  },
+  "licenses": {
+    "electron": "MIT",
+    "electron_builder": "MIT",
+    "better_sqlite3": "MIT",
+    "sqlite": "public-domain",
+    "yauzl": "MIT",
+    "yazl": "MIT",
+    "ollama": "MIT (client/runtime); model licenses are model-specific and not inferred"
+  },
+  "signing": {
+    "identity_configured": false,
+    "signtool_available": false
+  },
+  "required_gate_status": {
+    "minimum_8gb_no_discrete_gpu": "BLOCKED_ON_MISSING_HOST",
+    "windows_code_signing": "BLOCKED_ON_SIGNING_IDENTITY_OR_TOOL",
+    "ollama_live_regression": "BLOCKED_ON_LOCAL_RUNTIME"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "crealm-technical-validation",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Non-product validation shell for Crealm 1.0 technical gates",
+  "type": "module",
+  "main": "src/main.cjs",
+  "scripts": {
+    "postinstall": "electron-builder install-app-deps",
+    "test": "node scripts/electron-node-runner.cjs --test --test-concurrency=1 tests/*.test.mjs",
+    "validate:quick": "node scripts/electron-node-runner.cjs scripts/run-all.mjs --profile quick",
+    "validate:full": "node scripts/electron-node-runner.cjs scripts/run-all.mjs --profile full",
+    "benchmark:capacity": "node scripts/electron-node-runner.cjs scripts/capacity-benchmark.mjs --profile full",
+    "test:faults": "node scripts/electron-node-runner.cjs scripts/fault-injection.mjs",
+    "test:ai-live": "node scripts/electron-node-runner.cjs scripts/ai-live-regression.mjs",
+    "evidence:report": "node scripts/electron-node-runner.cjs scripts/generate-report.mjs",
+    "dist:matrix": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build-installers.ps1",
+    "test:lifecycle": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/installer-lifecycle.ps1"
+  },
+  "dependencies": {
+    "better-sqlite3": "12.11.1",
+    "yauzl": "3.4.0",
+    "yazl": "3.3.1"
+  },
+  "devDependencies": {
+    "electron": "43.1.0",
+    "electron-builder": "26.15.3"
+  }
+}

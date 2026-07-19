@@ -1,0 +1,55 @@
+{
+  "generated_at": "2026-07-19T16:55:32.907Z",
+  "profile": "full",
+  "dataset": {
+    "materials": 10000,
+    "assets": 2000,
+    "variantsPerAsset": 2,
+    "versionsPerVariant": 100,
+    "searchRuns": 200,
+    "saveRuns": 200
+  },
+  "expected_counts": {
+    "materials": 10000,
+    "assets": 2000,
+    "variants": 4000,
+    "versions": 400000,
+    "draft_heads": 4000,
+    "integrity_check": "ok",
+    "foreign_key_violations": 0,
+    "user_version": 1
+  },
+  "restored_counts": {
+    "materials": 10000,
+    "assets": 2000,
+    "variants": 4000,
+    "versions": 400000,
+    "draft_heads": 4000,
+    "integrity_check": "ok",
+    "foreign_key_violations": 0,
+    "user_version": 1
+  },
+  "metrics": {
+    "dataset_generation_ms": 3864.0241,
+    "cold_open_and_count_ms": 22.5783,
+    "cold_process_total_ms": 153.0629000000008,
+    "search_p95_ms": 0.003800000000410364,
+    "autosave_p95_ms": 2.6692000000002736,
+    "backup_ms": 3380.9453000000003,
+    "restore_ms": 2226.9578999999994,
+    "database_bytes": 294932480,
+    "backup_bytes": 294933180,
+    "peak_rss_bytes": 672477184
+  },
+  "assertions": {
+    "counts_match_after_restore": true,
+    "integrity_check": true,
+    "foreign_keys_valid": true,
+    "backup_sha256_matches_restored_database": true,
+    "cold_start_lte_5000ms": true,
+    "search_p95_lte_200ms": true,
+    "autosave_p95_lte_100ms": true
+  },
+  "status": "PASS",
+  "scope": "Measured on the current reference host only; this does not satisfy the 8 GB/no-discrete-GPU gate."
+}

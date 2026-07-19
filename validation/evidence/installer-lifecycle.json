@@ -1,0 +1,37 @@
+{
+    "generated_at":  "2026-07-19T17:00:45.5931134Z",
+    "scope":  "Crealm Validation Shell only; workspace and installation roots are disposable validation paths.",
+    "installers":  [
+                       {
+                           "version":  "0.1.0",
+                           "signature_status":  "NotSigned"
+                       },
+                       {
+                           "version":  "0.2.0",
+                           "signature_status":  "NotSigned"
+                       }
+                   ],
+    "steps":  [
+                  {
+                      "name":  "install_v1_and_seed",
+                      "exit_code":  0,
+                      "passed":  true
+                  },
+                  {
+                      "name":  "upgrade_v2_and_verify",
+                      "exit_code":  0,
+                      "file_version":  "0.2.0",
+                      "passed":  true
+                  },
+                  {
+                      "name":  "uninstall_and_retain_workspace",
+                      "exit_code":  0,
+                      "database_retained":  true,
+                      "binary_removed":  true,
+                      "passed":  true
+                  }
+              ],
+    "unsigned_lifecycle":  "PASS",
+    "signed_lifecycle":  "BLOCKED",
+    "signed_blocker":  "No valid Authenticode signature on both installers."
+}

@@ -1,0 +1,55 @@
+{
+  "generated_at": "2026-07-19T16:54:23.603Z",
+  "profile": "quick",
+  "dataset": {
+    "materials": 500,
+    "assets": 100,
+    "variantsPerAsset": 2,
+    "versionsPerVariant": 10,
+    "searchRuns": 40,
+    "saveRuns": 40
+  },
+  "expected_counts": {
+    "materials": 500,
+    "assets": 100,
+    "variants": 200,
+    "versions": 2000,
+    "draft_heads": 200,
+    "integrity_check": "ok",
+    "foreign_key_violations": 0,
+    "user_version": 1
+  },
+  "restored_counts": {
+    "materials": 500,
+    "assets": 100,
+    "variants": 200,
+    "versions": 2000,
+    "draft_heads": 200,
+    "integrity_check": "ok",
+    "foreign_key_violations": 0,
+    "user_version": 1
+  },
+  "metrics": {
+    "dataset_generation_ms": 66.79939999999999,
+    "cold_open_and_count_ms": 5.734799999999993,
+    "cold_process_total_ms": 203.3496,
+    "search_p95_ms": 0.01089999999999236,
+    "autosave_p95_ms": 3.806100000000015,
+    "backup_ms": 122.72810000000004,
+    "restore_ms": 28.71429999999998,
+    "database_bytes": 2220032,
+    "backup_bytes": 2220730,
+    "peak_rss_bytes": 61394944
+  },
+  "assertions": {
+    "counts_match_after_restore": true,
+    "integrity_check": true,
+    "foreign_keys_valid": true,
+    "backup_sha256_matches_restored_database": true,
+    "cold_start_lte_5000ms": true,
+    "search_p95_lte_200ms": true,
+    "autosave_p95_lte_100ms": true
+  },
+  "status": "PASS",
+  "scope": "Quick smoke profile; not a capacity commitment."
+}
